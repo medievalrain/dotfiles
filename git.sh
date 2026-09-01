@@ -1,0 +1,11 @@
+git config --global user.email "dev@vlad.ph"
+git config --global user.name "medievalrain"
+git config --global pull.rebase true
+git config --global init.defaultBranch master
+git config --global push.autoSetupRemote true
+git config --global fetch.prune true
+git config --global rerere.enabled true
+git config --global rebase.updateRefs true
+git config --global merge.conflictStyle zdiff3
+git config --global diff.algorithm histogram
+git config --global diff.colorMoved zebra
