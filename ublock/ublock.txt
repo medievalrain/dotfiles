@@ -5,6 +5,8 @@ rutracker.org###main-nav
 rutracker.org###idx-sidebar2
 rutracker.org###page_footer
 rutracker.org##.bottom_info
+rutracker.org###latest_news
+rutracker.org###forums_top_links
 
 youtube.com##[aria-label="Ask"]:upward(yt-button-view-model)
 youtube.com##[aria-label="Share"]:upward(yt-button-view-model)
