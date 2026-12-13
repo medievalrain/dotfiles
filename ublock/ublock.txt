@@ -11,6 +11,7 @@ youtube.com##[aria-label="Share"]:upward(yt-button-view-model)
 youtube.com##[aria-label="Download"]:upward(yt-button-view-model)
 youtube.com##[aria-label="Thanks"]:upward(yt-button-view-model)
 youtube.com##ytd-download-button-renderer
+youtube.com##ytd-masthead ytd-button-renderer:has(> yt-button-shape > button[aria-label="Create"])
 
 www.youtube.com###country-code
 www.youtube.com##ytd-rich-section-renderer:has(a[href^="/playables"])
