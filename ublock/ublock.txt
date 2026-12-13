@@ -14,6 +14,7 @@ youtube.com##ytd-download-button-renderer
 
 www.youtube.com###country-code
 www.youtube.com##ytd-rich-section-renderer:has(a[href^="/playables"])
+www.youtube.com###voice-search-button
 
 ||www.tbank.ru/api/front/supreme-beer/event$xhr,important
 tbank.ru##footer
@@ -62,3 +63,7 @@ vkusvill.ru##footer
 vkusvill.ru##div._top-sections-app
 vkusvill.ru##div._top-sections-b2b
 vkusvill.ru##div._top-sections-survey
+
+||hh.ru/anatskytics
+hh.ru##div[class^="HH-ContainerForMicroFrontend-careerSearchBanner"]
+hh.ru##div:has(> div[data-qa="branded-employers-wizard-header"])
