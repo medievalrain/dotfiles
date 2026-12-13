@@ -18,10 +18,11 @@ youtube.com##ytd-guide-section-renderer:has(> #items > ytd-guide-entry-renderer 
 youtube.com###footer
 youtube.com##ytd-compact-link-renderer:has(> a[href^="https://families.youtube.com/"])
 youtube.com##div#items.yt-multi-page-menu-section-renderer:has(> ytd-compact-link-renderer > a > tp-yt-paper-item > #content-icon path[d^="M19 2H5a4 4 0 00-4 4v10"])
-
 www.youtube.com###country-code
 www.youtube.com##ytd-rich-section-renderer:has(a[href^="/playables"])
 www.youtube.com###voice-search-button
+youtube.com##button-view-model.ytwReelActionBarViewModelHostDesktopActionButton:has(> label > button[aria-label="Remix"])
+youtube.com##.ytReelMetapanelViewModelMetapanelItem:has(> yt-shorts-suggested-action-view-model)
 
 ||www.tbank.ru/api/front/supreme-beer/event$xhr,important
 tbank.ru##footer
