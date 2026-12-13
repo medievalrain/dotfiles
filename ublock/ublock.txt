@@ -35,6 +35,10 @@ x.com##[aria-label="Footer"]
 x.com##[aria-label="Grok actions"]
 x.com##[aria-label="Creator Studio"]
 x.com##div:has([data-testid="tweetTextarea_0"][role="textbox"][aria-label="Post text"]):has([data-testid="toolBar"]):upward(div:has(> div > [role="progressbar"][aria-valuemax="100"]))
+x.com##section:has(> div > a[href="/i/premium_sign_up"])
+||api.x.com/graphql/*/whoToFollowListQuery^$xhr,domain=x.com
+x.com##section:has(> div[data-who-to-follow])
+x.com##a[href="/i/calls"]
 
 ozon.ru##[data-widget="advVideoBanner"]
 ozon.ru##[data-widget="advBanner"]
