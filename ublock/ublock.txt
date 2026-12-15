@@ -73,10 +73,10 @@ perekrestok.ru##footer
 ||ads.x5media.ru^
 
 vkusvill.ru##div#js-header-top-btn
-vkusvill.ru##footer
 vkusvill.ru##div._top-sections-app
 vkusvill.ru##div._top-sections-b2b
 vkusvill.ru##div._top-sections-survey
+vkusvill.ru##.Footer
 
 ||hh.ru/anatskytics
 hh.ru##div[class^="HH-ContainerForMicroFrontend-careerSearchBanner"]
